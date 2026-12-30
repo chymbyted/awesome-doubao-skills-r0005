@@ -11,12 +11,11 @@ Excel 工作簿技能：用 openpyxl 读取 CSV/表格、生成带公式与格�
 
 ## internal-comms
 
-内部沟通与文档写作技能：内置 3P 进展通报、公司通讯、FAQ、通用内部文档等格式规范与示例，可在写完文档后按团队约定整理成稿。
+internal-comms：内部沟通写作技能，含 3P 更新、公司简讯、FAQ、通用内部沟通（含周报）的写作规范与版式示例。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0005-p35)
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p160)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0005-p35/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p160/releases/latest/download/skill.zip)
 ## theme-factory
 
 为演示文稿、文档和网页提供配色与字体主题的设计技能，含 10 套预设主题。
