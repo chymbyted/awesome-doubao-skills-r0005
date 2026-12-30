@@ -27,8 +27,8 @@ Excel 工作簿技能：用 openpyxl 读取 CSV/表格、生成带公式与格�
 
 ## frontend-design
 
-frontend-design：网页界面设计技能包（配色、字体层级、版式与动效规范），适用于制作有独特风格的静态页面与落地页
+Web page and interface design skill: layout, typography hierarchy and visual polish for HTML artifacts.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0005-p106)
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p124)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0005-p106/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p124/releases/latest/download/skill.zip)
