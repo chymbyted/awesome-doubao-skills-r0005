@@ -38,3 +38,11 @@ Frontend interface design skill: visual hierarchy, typography and layout guidanc
 [Skill 仓库](https://github.com/chymbyted/skill-r0005-p215)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0005-p215/releases/latest/download/skill.zip)
+
+## pdf
+
+PDF 表单填写与文档处理技能：可填写表单识别、字段提取与填写、文本与表格提取、合并拆分等常用 PDF 操作。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p239)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p239/releases/latest/download/skill.zip)
