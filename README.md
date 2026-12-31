@@ -18,11 +18,11 @@ internal-comms：内部沟通写作技能，含 3P 更新、公司简讯、FAQ�
 [安装 Skill](https://github.com/chymbyted/skill-r0005-p160/releases/latest/download/skill.zip)
 ## theme-factory
 
-Theme toolkit for styling artifacts (slides, docs, reports, HTML pages) with 10 preset color and font themes.
+Theme Factory: toolkit for styling artifacts with a theme. 10 preset color and font themes for slides, docs, reports and HTML pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0005-p185)
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p206)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0005-p185/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p206/releases/latest/download/skill.zip)
 ## frontend-design
 
 Frontend interface design skill: visual hierarchy, typography and layout guidance for building distinctive web pages.
