@@ -45,3 +45,11 @@ PDF 表单填写与文档处理技能：可填写表单识别、字段提取与�
 [Skill 仓库](https://github.com/chymbyted/skill-r0005-p281)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0005-p281/releases/latest/download/skill.zip)
+
+## pptx
+
+制作与校验 PowerPoint 幻灯片（.pptx）的技能：用 pptxgenjs 生成结构化汇报、套用主题、提取文本并做 OOXML 校验。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p303)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p303/releases/latest/download/skill.zip)
