@@ -53,3 +53,11 @@ PDF 表单填写与文档处理技能：可填写表单识别、字段提取与�
 [Skill 仓库](https://github.com/chymbyted/skill-r0005-p303)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0005-p303/releases/latest/download/skill.zip)
+
+## algorithmic-art
+
+Algorithmic art with p5.js: create interactive generative-art web pages with seeded randomness, plus a written algorithmic philosophy. 生成式算法艺术：用 p5.js 做可交互的生成艺术网页，并附创作理念说明。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0005-p337)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0005-p337/releases/latest/download/skill.zip)
